@@ -1,0 +1,7 @@
+Baseline,Class,n_samples,n_unique_proteins,n_non_unique_draws
+A-only,High,1000,149,851
+A-only,Low,1000,196,804
+B-only,High,1000,196,804
+B-only,Low,1000,611,389
+A-or-B mix,High,1000,284,716
+A-or-B mix,Low,1000,637,363
