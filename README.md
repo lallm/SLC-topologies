@@ -86,7 +86,3 @@ Per protein per complex: maximum fraction of any annotated TM domain overlapping
 Two scores per PPI: `cov_A` (SLC) and `cov_B` (interactor).
 
 ---
-
-## Citation
-
-> Manuscript in preparation.
